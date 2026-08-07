@@ -165,8 +165,11 @@
       gap: 0.25rem;
       margin-bottom: 0.3rem;
     }
-    .r-title  { font-family: var(--font-serif); font-size: 1.05rem; font-weight: 400; }
-    .r-date   { font-size: 0.78rem; color: var(--text3); font-style: italic; white-space: nowrap; }
+    .r-title  { font-family: var(--font-serif); font-size: 1.05rem; font-weight: 400; flex: 1 1 auto; min-width: 0; }
+    .r-title a { transition: color var(--t); }
+    .r-title a:hover { color: var(--accent); }
+    .r-date   { font-size: 0.78rem; color: var(--text3); font-style: italic; white-space: nowrap; flex: 0 0 auto; }
+    .r-desc strong { font-weight: 700; color: var(--text); }
     .r-org    { font-size: 0.88rem; color: var(--text2); margin-bottom: 0.2rem; }
     .r-loc    { font-size: 0.82rem; color: var(--text3); font-style: italic; margin-bottom: 0.6rem; }
     .r-desc   { color: var(--text2); font-size: 0.88rem; line-height: 1.7; }
@@ -260,6 +263,24 @@
             John Martinson Honors Program &nbsp;·&nbsp; TriBeta Biological Honors Society<br>
             Thesis: <em>"Engineering a Nanoplastic-Binding Probiotic"</em>
           </div>
+        </div>
+      </div>
+
+      <div class="r-section">
+        <h2 class="r-section-title">Publications</h2>
+        <div class="r-entry">
+          <div class="r-entry-head">
+            <div class="r-title"><a href="https://www.biorxiv.org/content/10.64898/2026.05.22.727328v1" target="_blank" rel="noopener noreferrer">Rapid in vitro synthesis of DNA templates via Sidewinder for polyadenylated Hantavirus mRNA vaccine candidates</a></div>
+            <div class="r-date">May 2026</div>
+          </div>
+          <div class="r-desc"><strong>Abraham, E.</strong>, Andrade, J., Davis, A., Gawda, T., Glanville, J., Graves, D., Huang, J., Hur, J., Kim, S., Paul, J.-S., Robinson, N.E., Sanfiorenzo, C., Wang, S., Zhang, R.J., Zhang, W., Zhao, T., Zhou, J., Wang, K. — <em>bioRxiv</em> &nbsp;·&nbsp; doi:10.64898/2026.05.22.727328</div>
+        </div>
+        <div class="r-entry">
+          <div class="r-entry-head">
+            <div class="r-title"><a href="https://www.biorxiv.org/content/10.64898/2026.05.01.722326v1" target="_blank" rel="noopener noreferrer">One-pot parallel Sidewinder construction from oligo pools</a></div>
+            <div class="r-date">May 2026</div>
+          </div>
+          <div class="r-desc">Robinson, N.E., Paul, J.-S., Zhang, W., Zhang, H., Wang, S., Zhao, T., <strong>Abraham, E.</strong>, Simpson, B., Wang, K. — <em>bioRxiv</em> &nbsp;·&nbsp; doi:10.64898/2026.05.01.722326</div>
         </div>
       </div>
 
